@@ -2,7 +2,14 @@
 	"anvil_cost": 4,
 	"description": {
 		"translate": "藏蛇图",
-		"color": "#e03d02"
+		"color": "#e03d02",
+		"extra": [
+			{
+				"translate": " 更多的...蛇咬...",
+				"color": "gray",
+				"italic": true
+			}
+		]
 	},
 	"effects": {
 		"minecraft:post_attack": [

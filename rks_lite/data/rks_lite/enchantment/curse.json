@@ -2,7 +2,14 @@
 	"anvil_cost": 4,
 	"description": {
 		"translate": "诅咒",
-		"color": "light_purple"
+		"color": "light_purple",
+		"extra": [
+			{
+				"translate": " 近战攻击附带中毒、凋零、寄生与点燃",
+				"color": "gray",
+				"italic": true
+			}
+		]
 	},
 	"effects": {
 		"minecraft:post_attack": [

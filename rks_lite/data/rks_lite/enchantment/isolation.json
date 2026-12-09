@@ -2,7 +2,14 @@
   "anvil_cost": 1,
   "description": {
     "translate": "虚无",
-    "color": "#71009e"
+    "color": "#71009e",
+    "extra": [
+      {
+        "translate": " 屏蔽路径点的传输与接收",
+        "color": "gray",
+        "italic": true
+      }
+    ]
   },
   "effects": {
     "minecraft:attributes": [

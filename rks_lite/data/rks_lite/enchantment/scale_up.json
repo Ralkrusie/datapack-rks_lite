@@ -2,7 +2,14 @@
   "anvil_cost": 0,
   "description": {
     "translate": "变大",
-    "color": "light_purple"
+    "color": "light_purple",
+    "extra": [
+      {
+        "translate": " 增大自身体型",
+        "color": "gray",
+        "italic": true
+      }
+    ]
   },
   "effects": {
     "minecraft:attributes": [
@@ -76,7 +83,6 @@
             "id": "rks_lite:enchantment.scale_up",
             "operation": "add_multiplied_base"
         }
-
     ]
   },
   "max_cost": {

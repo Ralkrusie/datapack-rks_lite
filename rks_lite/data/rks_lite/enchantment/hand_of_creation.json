@@ -2,7 +2,14 @@
   "anvil_cost": 2,
   "description": {
     "translate": "创造之手",
-    "color": "yellow"
+    "color": "yellow",
+    "extra": [
+      {
+        "translate": " 提升方块交互距离",
+        "color": "gray",
+        "italic": true
+      }
+    ]
   },
   "effects": {
     "minecraft:attributes": [
@@ -18,7 +25,6 @@
       }
     ]
   },
-  
   "max_cost": {
     "base": 12,
     "per_level_above_first": 11

@@ -2,7 +2,14 @@
 	"anvil_cost": 4,
 	"description": {
 		"translate": "与我一战",
-		"color": "#ff442f"
+		"color": "#ff442f",
+		"extra": [
+			{
+				"translate": " 近战攻击给予双方短暂力量效果",
+				"color": "gray",
+				"italic": true
+			}
+		]
 	},
 	"effects": {
 		"minecraft:post_attack": [
@@ -26,7 +33,7 @@
 					}
 				}
 			},
-            {
+			{
 				"enchanted": "attacker",
 				"affected": "attacker",
 				"effect": {

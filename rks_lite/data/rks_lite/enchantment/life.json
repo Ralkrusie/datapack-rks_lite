@@ -2,7 +2,14 @@
   "anvil_cost": 10,
   "description": {
     "translate": "愈伤",
-    "color": "#8CE08C"
+    "color": "#8CE08C",
+    "extra": [
+      {
+        "translate": " 生命恢复Ⅰ",
+        "color": "gray",
+        "italic": true
+      }
+    ]
   },
   "effects": {
     "minecraft:tick": [

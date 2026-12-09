@@ -1,7 +1,7 @@
 {
     "pack": {
-        "description": "rks_lite-原版内容扩展(v3.7)",
-        "min_format": [94, 1],
-        "max_format": [94, 1]
+        "description": "rks_lite-原版内容扩展(v4.2)",
+        "min_format": [107, 1],
+        "max_format": [107, 1]
     }
 }

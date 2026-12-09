@@ -2,7 +2,14 @@
 	"anvil_cost": 4,
 	"description": {
 		"translate": "我自己兑奖！",
-		"color": "light_purple"
+		"color": "light_purple",
+		"extra": [
+			{
+				"translate": " 左键任意方块即可兑换奖励",
+				"color": "gray",
+				"italic": true
+			}
+		]
 	},
 	"effects": {
 		"minecraft:hit_block": [

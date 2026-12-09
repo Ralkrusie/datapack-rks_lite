@@ -2,9 +2,15 @@
   "anvil_cost": 6,
   "description": {
     "translate": "活力",
-    "color": "#8CE08C"
+    "color": "#8CE08C",
+    "extra": [
+      {
+        "translate": " 提升移速",
+        "color": "gray",
+        "italic": true
+      }
+    ]
   },
-
   "effects": {
     "minecraft:attributes": [
       {

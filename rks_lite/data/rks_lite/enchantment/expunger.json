@@ -2,7 +2,14 @@
 	"anvil_cost": 4,
 	"description": {
 		"translate": "灭除之刃",
-		"color": "light_purple"
+		"color": "light_purple",
+		"extra": [
+			{
+				"translate": " 近战攻击附加额外穿透伤害",
+				"color": "gray",
+				"italic": true
+			}
+		]
 	},
 	"effects": {
 		"minecraft:post_attack": [

@@ -2,7 +2,14 @@
   "anvil_cost": 4,
   "description": {
     "translate": "草径行者",
-    "color": "#4CAF50"
+    "color": "#4CAF50",
+    "extra": [
+      {
+        "translate": " 免疫仙人掌和浆果丛，将脚下的泥土转化为草方块",
+        "color": "gray",
+        "italic": true
+      }
+    ]
   },
   "effects": {
     "minecraft:damage_immunity": [
@@ -81,7 +88,7 @@
               "condition": "minecraft:entity_properties",
               "entity": "this",
               "predicate": {
-                "flags": {
+                "minecraft:flags": {
                   "is_on_ground": true
                 }
               }
@@ -92,7 +99,7 @@
                 "condition": "minecraft:entity_properties",
                 "entity": "this",
                 "predicate": {
-                  "vehicle": {}
+                  "minecraft:vehicle": {}
                 }
               }
             }

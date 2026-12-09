@@ -2,7 +2,14 @@
   "anvil_cost": 1,
   "description": {
     "translate": "坚韧",
-    "color": "#8CE08C"
+    "color": "#8CE08C",
+    "extra": [
+      {
+        "translate": " 提升坐骑的防护能力",
+        "color": "gray",
+        "italic": true
+      }
+    ]
   },
   "effects": {
     "minecraft:damage_protection": [

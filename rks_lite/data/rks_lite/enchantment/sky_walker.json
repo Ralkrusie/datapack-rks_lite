@@ -2,7 +2,14 @@
   "anvil_cost": 4,
   "description": {
     "translate": "天行者",
-    "color": "light_purple"
+    "color": "light_purple",
+    "extra": [
+      {
+        "translate": " 将脚下的空气转化为红树树叶",
+        "color": "gray",
+        "italic": true
+      }
+    ]
   },
   "effects": {
     "minecraft:damage_immunity": [
@@ -33,7 +40,7 @@
             "type": "minecraft:simple_state_provider",
             "state": {
               "Name": "minecraft:mangrove_leaves",
-                "Properties": {
+              "Properties": {
                 "persistent": "false"
               }
             }
@@ -86,7 +93,7 @@
                 "condition": "minecraft:entity_properties",
                 "entity": "this",
                 "predicate": {
-                  "vehicle": {}
+                  "minecraft:vehicle": {}
                 }
               }
             },
@@ -96,7 +103,7 @@
                 "condition": "minecraft:entity_properties",
                 "entity": "this",
                 "predicate": {
-                  "flags": {
+                  "minecraft:flags": {
                     "is_sneaking": true
                   }
                 }

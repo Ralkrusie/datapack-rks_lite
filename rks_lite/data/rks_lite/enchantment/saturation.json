@@ -2,7 +2,14 @@
   "anvil_cost": 4,
   "description": {
     "translate": "滋养",
-    "color": "#8CE08C"
+    "color": "#8CE08C",
+    "extra": [
+      {
+        "translate": " 周期性获得饱和效果",
+        "color": "gray",
+        "italic": true
+      }
+    ]
   },
   "effects": {
     "minecraft:tick": [

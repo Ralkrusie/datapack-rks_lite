@@ -2,7 +2,14 @@
 	"anvil_cost": 4,
 	"description": {
 		"translate": "蛇咬",
-		"color": "dark_green"
+		"color": "dark_green",
+		"extra": [
+			{
+				"translate": " 近战攻击附带中毒",
+				"color": "gray",
+				"italic": true
+			}
+		]
 	},
 	"effects": {
 		"minecraft:post_attack": [

@@ -2,7 +2,14 @@
   "anvil_cost": 4,
   "description": {
     "translate": "熔岩行者",
-    "color": "#FF5733"
+    "color": "#FF5733",
+    "extra": [
+      {
+        "translate": " 将脚下的岩浆转化为岩浆块",
+        "color": "gray",
+        "italic": true
+      }
+    ]
   },
   "effects": {
     "attributes": [
@@ -97,7 +104,7 @@
               "condition": "minecraft:entity_properties",
               "entity": "this",
               "predicate": {
-                "flags": {
+                "minecraft:flags": {
                   "is_on_ground": true
                 }
               }
@@ -108,7 +115,7 @@
                 "condition": "minecraft:entity_properties",
                 "entity": "this",
                 "predicate": {
-                  "vehicle": {}
+                  "minecraft:vehicle": {}
                 }
               }
             }

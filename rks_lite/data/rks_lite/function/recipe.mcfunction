@@ -9,5 +9,24 @@ recipe give @a rks_lite:vibrant
 recipe give @a rks_lite:warding
 recipe give @a rks_lite:ominous_trial_key
 recipe give @a rks_lite:trial_key
-
-
+recipe give @a rks_lite:cube_size_down_1
+recipe give @a rks_lite:cube_size_down_2
+recipe give @a rks_lite:cube_size_down_3
+recipe give @a rks_lite:cube_size_down_4
+recipe give @a rks_lite:cube_size_down_5
+recipe give @a rks_lite:cube_size_down_6
+recipe give @a rks_lite:cube_size_down_7
+recipe give @a rks_lite:cube_size_down_8
+recipe give @a rks_lite:cube_size_up_1
+recipe give @a rks_lite:cube_size_up_2
+recipe give @a rks_lite:cube_size_up_3
+recipe give @a rks_lite:cube_size_up_4
+recipe give @a rks_lite:cube_size_up_5
+recipe give @a rks_lite:cube_size_up_6
+recipe give @a rks_lite:cube_size_up_7
+recipe give @a rks_lite:cube_size_up_8
+recipe give @a rks_lite:cinnaber
+recipe give @a rks_lite:sulfur_cube_bucket
+recipe give @a rks_lite:sulfur_spike
+recipe give @a rks_lite:sulfur_spike_from_sulfur_stonecutting
+recipe give @a rks_lite:sulfur_from_gunpowder

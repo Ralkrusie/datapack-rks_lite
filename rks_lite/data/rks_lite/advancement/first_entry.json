@@ -12,7 +12,7 @@
         "icon": {
             "id": "minecraft:enchanted_book"
         },
-        "title": "新的开始",
+        "title": "更多的魔咒",
         "description": "加载rks_lite数据包",
         "background": "minecraft:block/gray_wool"
     }

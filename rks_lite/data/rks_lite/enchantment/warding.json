@@ -2,7 +2,14 @@
   "anvil_cost": 30,
   "description": {
     "translate": "护佑",
-    "color": "#8CE08C"
+    "color": "#8CE08C",
+    "extra": [
+      {
+        "translate": " 抗性提升Ⅰ",
+        "color": "gray",
+        "italic": true
+      }
+    ]
   },
   "effects": {
     "minecraft:damage_protection": [

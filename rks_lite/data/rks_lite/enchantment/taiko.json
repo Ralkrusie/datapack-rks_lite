@@ -2,7 +2,14 @@
   "anvil_cost": 2,
   "description": {
     "translate": "太空漫游者",
-    "color": "#00CED1"
+    "color": "#00CED1",
+    "extra": [
+      {
+        "translate": " 减少重力和摔落伤害",
+        "color": "gray",
+        "italic": true
+      }
+    ]
   },
   "effects": {
     "minecraft:attributes": [

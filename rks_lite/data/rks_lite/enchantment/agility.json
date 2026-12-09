@@ -2,7 +2,14 @@
   "anvil_cost": 4,
   "description": {
     "translate": "敏捷",
-    "color": "#55e3ff"
+    "color": "#55e3ff",
+    "extra": [
+      {
+        "translate": " 提升坐骑的机动性",
+        "color": "gray",
+        "italic": true
+      }
+    ]
   },
   "effects": {
     "minecraft:attributes": [
@@ -77,7 +84,6 @@
         "operation": "add_multiplied_base"
       }
     ]
-    
   },
   "max_cost": {
     "base": 12,

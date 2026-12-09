@@ -15,6 +15,10 @@
         "rks_lite:sturdy",
         "rks_lite:shared_fate",
         "rks_lite:fight_me",
-        "rks_lite:snake_bite"
+        "rks_lite:snake_bite",
+        "rks_lite:streamlined",
+        "rks_lite:bounce",
+        "rks_lite:skate",
+        "rks_lite:grip"
     ]
 }

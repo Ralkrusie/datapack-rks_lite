@@ -2,7 +2,14 @@
   "anvil_cost": 1,
   "description": {
     "translate": "大运",
-    "color": "light_purple"
+    "color": "light_purple",
+    "extra": [
+      {
+        "translate": " 极大地提升移速",
+        "color": "gray",
+        "italic": true
+      }
+    ]
   },
   "effects": {
     "minecraft:attributes": [
